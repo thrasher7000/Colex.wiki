@@ -1,8 +1,8 @@
 # MPC Sistema de información
 
-## ## ## ## ## Colaboradores
+## Colaboradores
 
-* * * * * * * * * Miguel Angel Rivera
-* * * * * * * * * Hector Felipe Quinetero
-* * * * * * * * * Pablo Andres Ramirez
-* * * * * * * * * Brayan Mendez :v
+*  Miguel Angel Rivera
+*  Hector Felipe Quinetero
+*  Pablo Andres Ramirez
+*  Brayan Mendez :v
